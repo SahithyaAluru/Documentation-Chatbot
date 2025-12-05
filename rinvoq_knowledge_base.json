@@ -1,0 +1,77 @@
+{
+  "drug_name": "RINVOQ (upadacitinib)",
+  "approval_year": "2019",
+  "indications": {
+    "rheumatoid_arthritis": {
+      "population": "adults with moderately to severely active rheumatoid arthritis",
+      "prerequisite": "inadequate response or intolerance to one or more TNF blockers",
+      "dosage": "15 mg once daily"
+    },
+    "psoriatic_arthritis": {
+      "population": "adults and pediatric patients 2 years of age and older",
+      "prerequisite": "inadequate response or intolerance to one or more TNF blockers",
+      "dosage": "15 mg once daily (adults)"
+    },
+    "atopic_dermatitis": {
+      "population": "adults and pediatric patients 12 years of age and older",
+      "prerequisite": "refractory, moderate to severe atopic dermatitis not adequately controlled with other systemic drugs",
+      "dosage": "15 mg once daily, may increase to 30 mg once daily"
+    },
+    "ulcerative_colitis": {
+      "population": "adults with moderately to severely active ulcerative colitis",
+      "prerequisite": "inadequate response or intolerance to one or more TNF blockers",
+      "dosage": "Induction: 45 mg once daily for 8 weeks, Maintenance: 15 mg once daily"
+    },
+    "crohns_disease": {
+      "population": "adults with moderately to severely active Crohn's disease",
+      "prerequisite": "inadequate response or intolerance to one or more TNF blockers",
+      "dosage": "Induction: 45 mg once daily for 12 weeks, Maintenance: 15 mg once daily"
+    },
+    "ankylosing_spondylitis": {
+      "population": "adults with active ankylosing spondylitis",
+      "prerequisite": "inadequate response or intolerance to one or more TNF blockers",
+      "dosage": "15 mg once daily"
+    },
+    "axial_spondyloarthritis": {
+      "population": "adults with active non-radiographic axial spondyloarthritis with objective signs of inflammation",
+      "prerequisite": "inadequate response or intolerance to TNF blocker therapy",
+      "dosage": "15 mg once daily"
+    },
+    "juvenile_arthritis": {
+      "population": "patients 2 years of age and older with active polyarticular juvenile idiopathic arthritis",
+      "prerequisite": "inadequate response or intolerance to one or more TNF blockers",
+      "dosage": "based on body weight"
+    },
+    "giant_cell_arteritis": {
+      "population": "adults with giant cell arteritis",
+      "prerequisite": "none specified",
+      "dosage": "15 mg once daily with corticosteroids"
+    }
+  },
+  "safety_warnings": [
+    "Serious infections including tuberculosis",
+    "Higher rate of all-cause mortality",
+    "Malignancies including lymphomas",
+    "Major adverse cardiovascular events",
+    "Thrombosis including pulmonary embolism"
+  ],
+  "contraindications": [
+    "Known hypersensitivity to upadacitinib or excipients"
+  ],
+  "common_side_effects": [
+    "Upper respiratory tract infections",
+    "Herpes zoster",
+    "Herpes simplex",
+    "Bronchitis",
+    "Nausea",
+    "Cough",
+    "Pyrexia",
+    "Acne",
+    "Headache"
+  ],
+  "drug_interactions": {
+    "cyp3a4_inhibitors": "Dosage modification required for some conditions",
+    "cyp3a4_inducers": "Not recommended"
+  },
+  "limitations": "Not recommended with other JAK inhibitors, biologic DMARDs, or potent immunosuppressants"
+}

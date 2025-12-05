@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RINVOQ Q&A Assistant - AbbVie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <h1 class="app-title">RINVOQ Q&A Assistant</h1>
+                    <span class="company-name">AbbVie</span>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn--outline btn--sm" id="helpBtn">Help</button>
+                    <button class="btn btn--outline btn--sm" id="exportBtn">Export Chat</button>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-container">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <h3>Quick Questions</h3>
+                    <div class="quick-actions">
+                        <button class="quick-btn" data-query="What is RINVOQ used for?">What is RINVOQ used for?</button>
+                        <button class="quick-btn" data-query="What are the side effects?">Side Effects</button>
+                        <button class="quick-btn" data-query="What is the dosage for rheumatoid arthritis?">RA Dosage</button>
+                        <button class="quick-btn" data-query="What are the warnings?">Warnings</button>
+                        <button class="quick-btn" data-query="Who cannot take RINVOQ?">Contraindications</button>
+                        <button class="quick-btn" data-query="Can RINVOQ be used with other JAK inhibitors?">Drug Interactions</button>
+                    </div>
+                </div>
+                
+                <div class="sidebar-section">
+                    <h3>Recent Queries</h3>
+                    <div class="recent-queries" id="recentQueries">
+                        <p class="no-queries">No recent queries</p>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Chat Container -->
+            <main class="chat-container">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="welcome-message">
+                        <div class="bot-avatar">🏥</div>
+                        <div class="message-content">
+                            <h3>Welcome to RINVOQ Q&A Assistant</h3>
+                            <p>I can help you find information about RINVOQ (upadacitinib) prescribing information. Ask me about indications, dosing, safety, or any other questions about this medication.</p>
+                            <div class="suggested-questions">
+                                <p><strong>Try asking:</strong></p>
+                                <ul>
+                                    <li>"What conditions is RINVOQ approved for?"</li>
+                                    <li>"What's the dosage for ulcerative colitis?"</li>
+                                    <li>"What are the main side effects?"</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Typing Indicator -->
+                <div class="typing-indicator hidden" id="typingIndicator">
+                    <div class="bot-avatar">🏥</div>
+                    <div class="typing-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+
+                <!-- Chat Input -->
+                <div class="chat-input-container">
+                    <div class="chat-input">
+                        <input type="text" 
+                               id="messageInput" 
+                               placeholder="Ask a question about RINVOQ..."
+                               class="form-control">
+                        <button id="sendBtn" class="btn btn--primary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22,2 15,22 11,13 2,9"></polygon>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Footer Disclaimer -->
+        <footer class="app-footer">
+            <div class="disclaimer">
+                <p><strong>Important:</strong> This chatbot provides information from RINVOQ prescribing information for educational purposes only. It does not constitute medical advice. Always consult with healthcare professionals for medical decisions and treatment recommendations.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Help Modal -->
+    <div class="modal hidden" id="helpModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>About RINVOQ Q&A Assistant</h3>
+                <button class="modal-close" id="closeHelpModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>This AI-powered assistant helps you find information from the RINVOQ (upadacitinib) prescribing information using natural language processing.</p>
+                
+                <h4>What you can ask about:</h4>
+                <ul>
+                    <li><strong>Indications:</strong> What conditions RINVOQ treats</li>
+                    <li><strong>Dosing:</strong> Recommended dosages for different conditions</li>
+                    <li><strong>Safety:</strong> Side effects, warnings, and precautions</li>
+                    <li><strong>Contraindications:</strong> Who should not take RINVOQ</li>
+                    <li><strong>Drug Interactions:</strong> Medications to avoid</li>
+                </ul>
+
+                <h4>How to use:</h4>
+                <ol>
+                    <li>Type your question in natural language</li>
+                    <li>The assistant will search the knowledge base</li>
+                    <li>Receive accurate, source-referenced answers</li>
+                    <li>Follow suggested questions for more information</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
